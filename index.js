@@ -16,7 +16,9 @@ globalproducts = products ;
     })
 
     
+            // <h1   style="font-weight: 600;    padding-top: 10px;  margin-bottom: 10px;  font-size: 16px; text-align: center; height: 50px;   " class="title">${product.title}</h1>
 
+            // <p style="  font-size: large;  padding-top: 30px;   text-align: center;  color: green; font-weight: bold;">price: $${product.price}</p>
 
 
 function displayproduct(products){
@@ -28,8 +30,8 @@ function displayproduct(products){
         return  `
         <div class="card" style="border: 1px solid #ccc; padding: 30px; margin: 35px; border-radius: 8px; width: 25%;display: inline-block; vertical-align: top;">
             <img src="${product.image}" alt="product image" style="width: 100%; height: 150px; object-fit: contain;">
-            <h1   style="font-weight: 600;    padding-top: 10px;  margin-bottom: 10px;  font-size: 16px; text-align: center; height: 50px;   " class="title">${product.title}</h1>
-            <p style="  font-size: large;  padding-top: 30px;   text-align: center;  color: green; font-weight: bold;">price: $${product.price}</p>
+            <h1 style="font-weight: 600; padding-top: 10px; margin-bottom: 10px; font-size: 16px; text-align: center; min-height: 50px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;" class="title">${product.title}</h1>
+            <p style="font-size: large; padding-top: 12px; text-align: center; color: green; font-weight: bold;">price: $${product.price}</p>
             <button class="btnn" style="  width:50%; height: 35px; margin:20px auto 0 auto; align-items: center; color: aliceblue; font-size: small;  background-color: rgb(63, 151, 252); display: block; border: none; border-radius: 8px;">Add to Cart</button>
         </div>
         `
@@ -39,6 +41,23 @@ function displayproduct(products){
     container.innerHTML = cardHtml ;
 
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -69,7 +88,12 @@ if(result.length === 0){
 
 
 
-// ////////////////////////////   category process start //////////////////////
+
+
+
+
+
+////////////////////////////   category process start //////////////////////
 
 
 
@@ -86,6 +110,7 @@ displayproduct(globalproducts);
 let lowtohigh = [...globalproducts];
 lowtohigh.sort((a ,b)=> a.price - b.price)
 displayproduct(lowtohigh);
+
 }else if( select === "price: high to low"){
 
 let hightolow = [...globalproducts];
@@ -106,8 +131,5 @@ displayproduct( hightolow);
 
 
 // /////////////////////// end //////////////////////////
-
-
-
 
 
