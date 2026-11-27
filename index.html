@@ -23,32 +23,10 @@
       <span class="navbar-toggler-icon"></span>
     </button>
     <div class="collapse navbar-collapse " id="navbarSupportedContent">
-     <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-       
-        <li class="nav-item dropdown ">
-          <a class="nav-link    dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-         Categories
-          </a>
-          <ul class="dropdown-menu ">
-            <li><a class="dropdown-item" href="#">Electronics</a></li>
-             <li><hr class="dropdown-divider"></li> 
-            <li><a class="dropdown-item" href="#">jewelery</a></li>
-             <li><hr class="dropdown-divider"></li> 
-            <li><a class="dropdown-item" href="#">Men's Clothing</a></li>
-             <li><hr class="dropdown-divider"></li> 
-           <li><a class="dropdown-item" href="#">Women's Clothing</a></li>
-           <li><hr class="dropdown-divider"></li> 
-           <li><a class="dropdown-item" href="#">Price: Low to High</a></li>  <li><hr class="dropdown-divider"></li> 
-    <li><a class="dropdown-item" href="#">Price: High to Low</a></li>
-               <li><hr class="dropdown-divider"></li> 
-            <li><a class="dropdown-item all" href="#">All Products</a></li>
-
-          </ul>
-        </li>
-      </ul>
-      <form class="d-flex " role="search">
-        <input class="form-control  me-2 px-5" type="search" placeholder="Search" id="input" aria-label="Search"/>
-        <button class="btn btn-success" style="background-color: blue;" type="submit">Search</button>
+     
+      <form class="d-flex ms-auto" role="search">
+        <input class="form-control me-2 px-4" type="search" placeholder="Search" id="input" aria-label="Search"/>
+        <button class="btn btn-primary" style="background-color: blue;" type="submit">Search</button>
       </form>
     </div>
   </div>
@@ -59,6 +37,28 @@
 
 <h1 class="main" style="text-align: center;padding: 20px;">Product Cards</h1>
 
+
+<div class="filter-bar">
+  <div class="filter-group">
+    <span class="filter-label">Category</span>
+    <div class="pill-row" id="categoryButtons">
+      <button class="pill active" data-category="all">All</button>
+      <button class="pill" data-category="electronics">Electronics</button>
+      <button class="pill" data-category="jewelery">Jewelry</button>
+      <button class="pill" data-category="men's clothing">Men's Clothing</button>
+      <button class="pill" data-category="women's clothing">Women's Clothing</button>
+    </div>
+  </div>
+  <div class="filter-group">
+    <span class="filter-label">Sort by</span>
+    <div class="pill-row" id="sortButtons">
+      <button class="pill active" data-sort="none">Default</button>
+      <button class="pill" data-sort="low">Price: Low to High</button>
+      <button class="pill" data-sort="high">Price: High to Low</button>
+    </div>
+  </div>
+  <p class="result-count" id="resultCount"></p>
+</div>
 
 <div id="container" class="product-container"></div>
 

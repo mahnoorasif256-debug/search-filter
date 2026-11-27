@@ -8,8 +8,11 @@
 body {
     min-height: 100vh;
     margin: 0;
-    display: grid;
-    grid-template-rows: auto 1fr auto;
+    display: flex;
+    flex-direction: column;
+}
+.product-container {
+    flex: 1;
 }
 .container { 
     flex: 1;
@@ -117,8 +120,11 @@ font-size: larger;
 
 
 .footer{
-  max-width: 200%;
-height: 300px;
+  width: 100%;
+  height: auto;
+  min-height: 300px;
+  padding-bottom: 30px;
+  overflow: hidden;
 background-color: #091c52;
 color: white;
     font-family: "Poppins", sans-serif;   
@@ -196,3 +202,15 @@ height: auto;
 height: auto;
 }
 }
+
+
+/* ---------- filter bar (category + sort buttons) ---------- */
+.filter-bar{max-width:1100px;margin:0 auto 10px;padding:0 20px;font-family:"Poppins",sans-serif;}
+.filter-group{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:14px;}
+.filter-label{font-size:13px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:#0353a4;min-width:80px;}
+.pill-row{display:flex;flex-wrap:wrap;gap:10px;}
+.pill{border:1px solid #b6c9e6;background:#fff;color:#0353a4;padding:7px 18px;border-radius:50px;font-size:14px;font-weight:500;cursor:pointer;transition:all .25s ease;}
+.pill:hover{background:#aeeeed;border-color:#aeeeed;transform:translateY(-2px);}
+.pill.active{background:linear-gradient(135deg,#0353a4,#5b8def);border-color:transparent;color:#fff;box-shadow:0 4px 14px rgba(3,83,164,.35);}
+.result-count{font-size:13px;color:#6b7a90;margin:0;}
+@media(max-width:600px){.filter-label{min-width:100%;}.pill{padding:6px 14px;font-size:13px;}}
